@@ -1,6 +1,85 @@
+# SimpleFlashcards
+
+Aplicativo de estudos para criar, organizar e revisar flashcards de forma simples, sem necessidade de login ou conexão com a internet.
+
+* [Suporte](#suporte--simpleflashcards)
+* [Política de Privacidade](#política-de-privacidade--simpleflashcards)
+
+---
+
+# Suporte — SimpleFlashcards
+
+Precisa de ajuda com o **SimpleFlashcards**?
+
+Entre em contato pelo e-mail:
+
+**[diegocantelli19@gmail.com](mailto:diegocantelli19@gmail.com)**
+
+Ao enviar uma mensagem, descreva o problema encontrado e, quando possível, informe:
+
+* O modelo do seu dispositivo;
+* A versão do iOS ou Android;
+* O que você estava fazendo quando o problema aconteceu;
+* Uma captura de tela do problema, caso seja possível.
+
+## Perguntas frequentes
+
+### Preciso criar uma conta?
+
+Não. O **SimpleFlashcards** pode ser utilizado sem cadastro, login ou criação de conta.
+
+### Preciso estar conectado à internet?
+
+Não. Os decks, flashcards e informações de progresso ficam armazenados localmente no dispositivo.
+
+### Onde meus flashcards são armazenados?
+
+Os dados criados no aplicativo são armazenados localmente no próprio dispositivo.
+
+O desenvolvedor não possui acesso direto aos decks, perguntas, respostas ou demais conteúdos criados pelo usuário.
+
+### O que acontece se eu excluir o aplicativo?
+
+A exclusão do aplicativo pode remover permanentemente os decks, flashcards e dados de progresso armazenados no dispositivo.
+
+Antes de excluir o aplicativo, considere que os dados poderão não ser recuperados.
+
+### Como criar um deck?
+
+Na tela inicial, utilize a opção de adicionar um novo deck. Informe um nome para identificar o assunto que será estudado.
+
+### Como criar um flashcard?
+
+Abra um deck e utilize a opção de adicionar um novo card. Depois, preencha a pergunta e a resposta que serão utilizadas durante os estudos.
+
+### Como marcar um card como aprendido?
+
+Durante o uso do aplicativo, utilize a opção disponível no card para marcá-lo como aprendido. Essa ação não exclui o card.
+
+### O aplicativo exibe anúncios?
+
+Atualmente, o **SimpleFlashcards** não exibe anúncios.
+
+### Como relatar um problema ou enviar uma sugestão?
+
+Envie um e-mail para:
+
+**[diegocantelli19@gmail.com](mailto:diegocantelli19@gmail.com)**
+
+No título da mensagem, você pode informar:
+
+`Suporte SimpleFlashcards`
+
+## Contato
+
+**Desenvolvedor:** Diego Cantiello
+**E-mail:** [diegocantelli19@gmail.com](mailto:diegocantelli19@gmail.com)
+
+---
+
 # Política de Privacidade — SimpleFlashcards
 
-Última atualização: 04 de junho de 2026
+**Última atualização:** 04 de junho de 2026
 
 Esta Política de Privacidade descreve como o aplicativo **SimpleFlashcards** coleta, usa e protege as informações dos usuários.
 
